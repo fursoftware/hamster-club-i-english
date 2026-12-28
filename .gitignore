@@ -1,0 +1,8 @@
+*.bin
+*.cue
+*.chd
+*.iso
+*.mcd
+*.mcr
+*.sav
+__pycache__/
